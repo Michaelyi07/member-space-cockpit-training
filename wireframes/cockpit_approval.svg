@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" font-family="Microsoft YaHei, sans-serif">
+  <rect width="900" height="520" fill="#F7F9FC"/>
+  <rect x="0" y="0" width="900" height="54" fill="#1F3A5F"/>
+  <text x="24" y="35" fill="#FFFFFF" font-size="19">管理驾驶舱</text>
+  <g font-size="14" text-anchor="middle">
+    <text x="348" y="32" fill="#AFC2DA">经营看板</text>
+    <text x="452" y="32" fill="#AFC2DA">商机漏斗</text>
+    <text x="548" y="32" fill="#AFC2DA">风险</text>
+    <rect x="592" y="12" width="96" height="30" rx="4" fill="#FFFFFF"/>
+    <text x="640" y="32" fill="#1F3A5F" font-weight="bold">审批</text>
+    <text x="756" y="32" fill="#E8B04B">Agent 质量月报</text>
+  </g>
+  <rect x="24" y="72" width="852" height="30" rx="4" fill="#EEF3FA"/>
+  <text x="40" y="92" fill="#263445" font-size="13">审批为准实时更新 · 示例数字全部为虚构</text>
+  <!-- 三栏 -->
+  <g fill="#FFFFFF" stroke="#4A6FA5" stroke-width="1.5">
+    <rect x="24" y="118" width="270" height="240" rx="6"/>
+    <rect x="316" y="118" width="270" height="240" rx="6"/>
+    <rect x="608" y="118" width="268" height="240" rx="6"/>
+  </g>
+  <g font-size="15">
+    <text x="40" y="146" fill="#1F3A5F" font-weight="bold">待我审　4 件（虚构）</text>
+    <text x="332" y="146" fill="#1F3A5F" font-weight="bold">已审　36 件（虚构）</text>
+    <text x="624" y="146" fill="#8A3527" font-weight="bold">超时　2 件（虚构）</text>
+  </g>
+  <g font-size="12" fill="#263445">
+    <text x="40" y="172">按提交时间排序：</text>
+    <text x="40" y="196">· 合同审批 A-201（虚构）　等待 3h</text>
+    <text x="40" y="220">· 数据修正审批 D-05（虚构）　等待 5h</text>
+    <text x="40" y="244">· 资源占用审批 R-33（虚构）　等待 6h</text>
+    <text x="40" y="268">· 折扣审批 P-08（虚构）　等待 7h</text>
+    <text x="332" y="196">本月已审分类：</text>
+    <text x="332" y="220">合同 18 · 折扣 9 · 资源 6 ·</text>
+    <text x="332" y="244">数据修正 3（均为虚构）</text>
+    <text x="332" y="268">通过率 89%（虚构）</text>
+    <text x="624" y="172">超时明细含各环节等待时长：</text>
+    <text x="624" y="196">· R-33　资源核对环节 18h（虚构）</text>
+    <text x="624" y="220">· P-08　审批人排期 11h（虚构）</text>
+    <text x="624" y="244">超时 = 管理信号：</text>
+    <text x="624" y="268">链路上有人在等我们</text>
+  </g>
+  <!-- 详情联动 -->
+  <text x="48" y="396" fill="#1F3A5F" font-size="16" font-weight="bold">审批详情与口径联动</text>
+  <rect x="48" y="410" width="828" height="60" rx="6" fill="#FDF6EA" stroke="#C8791A"/>
+  <text x="64" y="434" fill="#8A5A12" font-size="13">数据修正审批 D-05（虚构）：修正影响「在籍会员企业数」的 10 月期末快照 · 通过后下一次数据刷新生效</text>
+  <text x="64" y="456" fill="#8A5A12" font-size="13">口径联动：续约以续约审批通过为计数时点 · 商机签约以合同审批完成为准 · 驳回项不进任何指标</text>
+  <text x="48" y="502" fill="#6B7A8C" font-size="13">线框示意 · 全虚构 · 不出现客户名与真实数据 · 审批永远由人点击，员工 AI 助手不能代为审批</text>
+</svg>

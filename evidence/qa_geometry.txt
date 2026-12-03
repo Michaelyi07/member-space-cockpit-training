@@ -1,0 +1,4 @@
+=== management_cockpit_training.pptx ===
+  几何门禁 PASS：无越界/溢出/重叠/超长。
+
+geometry_gate 退出码: 0 (0=通过, 1=存在FAIL禁交付)

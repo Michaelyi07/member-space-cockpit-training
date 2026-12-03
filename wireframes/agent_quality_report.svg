@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" font-family="Microsoft YaHei, sans-serif">
+  <rect width="900" height="520" fill="#F7F9FC"/>
+  <rect x="0" y="0" width="900" height="54" fill="#1F3A5F"/>
+  <text x="24" y="35" fill="#FFFFFF" font-size="19">管理驾驶舱</text>
+  <g font-size="14" text-anchor="middle">
+    <text x="348" y="32" fill="#AFC2DA">经营看板</text>
+    <text x="452" y="32" fill="#AFC2DA">商机漏斗</text>
+    <text x="548" y="32" fill="#AFC2DA">风险</text>
+    <text x="640" y="32" fill="#AFC2DA">审批</text>
+    <rect x="700" y="12" width="112" height="30" rx="4" fill="#FDF6EA" stroke="#C8791A"/>
+    <text x="756" y="32" fill="#8A5A12" font-weight="bold">Agent 质量月报</text>
+  </g>
+  <rect x="24" y="72" width="852" height="30" rx="4" fill="#EEF3FA"/>
+  <text x="40" y="92" fill="#263445" font-size="13">报告期：2026-10 月度 · 员工 AI 助手与智能代理整体质量 · 示例数字全部为虚构</text>
+  <text x="48" y="134" fill="#1F3A5F" font-size="16" font-weight="bold">四个数（四数联动读，单看会误判）</text>
+  <g stroke-width="1.5">
+    <rect x="24" y="150" width="200" height="104" rx="6" fill="#FFFFFF" stroke="#4A6FA5"/>
+    <rect x="244" y="150" width="200" height="104" rx="6" fill="#FFFFFF" stroke="#4A6FA5"/>
+    <rect x="464" y="150" width="200" height="104" rx="6" fill="#FFFFFF" stroke="#4A6FA5"/>
+    <rect x="684" y="150" width="192" height="104" rx="6" fill="#FBECEC" stroke="#B04A3A"/>
+  </g>
+  <g font-size="14">
+    <text x="40" y="178" fill="#263445" font-weight="bold">采纳率</text><text x="40" y="212" font-size="24" font-weight="bold" fill="#1F3A5F">86%</text><text x="40" y="238" font-size="12" fill="#6B7A8C">回答被采纳比例（虚构）</text>
+    <text x="260" y="178" fill="#263445" font-weight="bold">复核退回率</text><text x="260" y="212" font-size="24" font-weight="bold" fill="#1F3A5F">7%</text><text x="260" y="238" font-size="12" fill="#6B7A8C">复核中被退回比例（虚构）</text>
+    <text x="480" y="178" fill="#263445" font-weight="bold">转人工率</text><text x="480" y="212" font-size="24" font-weight="bold" fill="#1F3A5F">11%</text><text x="480" y="238" font-size="12" fill="#6B7A8C">转人工处理比例（虚构）</text>
+    <text x="700" y="178" fill="#8A3527" font-weight="bold">差错数</text><text x="700" y="212" font-size="24" font-weight="bold" fill="#8A3527">2 件</text><text x="700" y="238" font-size="12" fill="#8A3527">底线指标 · 逐条登记（虚构）</text>
+  </g>
+  <!-- 联动读法 -->
+  <text x="48" y="292" fill="#1F3A5F" font-size="16" font-weight="bold">联动读法 → 管理动作</text>
+  <g fill="#FFFFFF" stroke="#D6DFEA">
+    <rect x="48" y="306" width="828" height="34" rx="4"/>
+    <rect x="48" y="348" width="828" height="34" rx="4"/>
+    <rect x="48" y="390" width="828" height="34" rx="4"/>
+  </g>
+  <g font-size="13" fill="#263445">
+    <text x="64" y="328">采纳率高 + 复核退回率高 → 回答「顺口但不严谨」→ 优先修口径引用描述</text>
+    <text x="64" y="370">采纳率低 + 转人工率不高 → 用户在硬扛 → 安排使用培训或修能力覆盖</text>
+    <text x="64" y="412">差错数非零 → 逐条看登记：数据源错误走数据修正流程 · AI 引用错误反馈 AI 侧修复</text>
+  </g>
+  <!-- 复核队列入口 -->
+  <rect x="48" y="440" width="828" height="30" rx="4" fill="#FDF6EA" stroke="#C8791A"/>
+  <text x="64" y="460" fill="#8A5A12" font-size="13">问数结果引用到对外材料前须进复核队列：复核数字一致性 · 口径完整性 · 数据时间有效性 · 不得直接对外发送</text>
+  <text x="48" y="500" fill="#6B7A8C" font-size="13">线框示意 · 全虚构 · 不出现客户名与真实数据 · 月度粒度保证样本量稳定</text>
+</svg>

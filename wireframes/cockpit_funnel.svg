@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" font-family="Microsoft YaHei, sans-serif">
+  <rect width="900" height="520" fill="#F7F9FC"/>
+  <rect x="0" y="0" width="900" height="54" fill="#1F3A5F"/>
+  <text x="24" y="35" fill="#FFFFFF" font-size="19">管理驾驶舱</text>
+  <g font-size="14" text-anchor="middle">
+    <text x="348" y="32" fill="#AFC2DA">经营看板</text>
+    <rect x="404" y="12" width="96" height="30" rx="4" fill="#FFFFFF"/>
+    <text x="452" y="32" fill="#1F3A5F" font-weight="bold">商机漏斗</text>
+    <text x="548" y="32" fill="#AFC2DA">风险</text>
+    <text x="640" y="32" fill="#AFC2DA">审批</text>
+    <text x="756" y="32" fill="#E8B04B">Agent 质量月报</text>
+  </g>
+  <rect x="24" y="72" width="852" height="30" rx="4" fill="#EEF3FA"/>
+  <text x="40" y="92" fill="#263445" font-size="13">统计周期：2026-10 自然月 · 数据截至 10-31 · 示例数字全部为虚构</text>
+  <text x="48" y="134" fill="#1F3A5F" font-size="16" font-weight="bold">商机漏斗（层间转化）</text>
+  <g stroke="#4A6FA5" stroke-width="1.5">
+    <rect x="220" y="150" width="460" height="52" rx="6" fill="#DCE7F5"/>
+    <rect x="260" y="216" width="380" height="52" rx="6" fill="#FBF3E4" stroke="#C8791A"/>
+    <rect x="300" y="282" width="300" height="52" rx="6" fill="#F0F5FB"/>
+    <rect x="340" y="348" width="220" height="52" rx="6" fill="#FBF3E4" stroke="#C8791A"/>
+  </g>
+  <g font-size="14" fill="#263445" text-anchor="middle">
+    <text x="450" y="172" font-weight="bold">线索登记　320 条（虚构）</text>
+    <text x="450" y="192" font-size="12" fill="#6B7A8C">线索层 · 未计入商机</text>
+    <text x="450" y="238" font-weight="bold">进入流转（需求确认）　47 条（虚构）</text>
+    <text x="450" y="258" font-size="12" fill="#6B7A8C">= 本月新增商机数 · 层转化 15%（最陡）</text>
+    <text x="450" y="304" font-weight="bold">方案洽谈　38 条（虚构）</text>
+    <text x="450" y="324" font-size="12" fill="#6B7A8C">层转化 81%</text>
+    <text x="450" y="370" font-weight="bold">签约成交　31 条（虚构）</text>
+    <text x="450" y="390" font-size="12" fill="#6B7A8C">层转化 82%</text>
+  </g>
+  <g font-size="12" fill="#6B7A8C">
+    <text x="700" y="172">← 层流失 85%（最陡一层）</text>
+    <text x="660" y="238">← 管理动作先投这里</text>
+  </g>
+  <text x="48" y="440" fill="#C8791A" font-size="12">同源核对：商机转化率 = 本期签约 31 ÷ 本期进入流转 47 = 66%（虚构），与经营看板数字一致；对不上即为异常信号</text>
+  <text x="48" y="466" fill="#C8791A" font-size="12">读法：先找最陡一层 → 查层间停留时长 → 与经营看板「商机转化率 / 新增商机数」同源核对</text>
+  <text x="48" y="496" fill="#6B7A8C" font-size="13">线框示意 · 全虚构 · 不出现客户名与真实数据</text>
+</svg>

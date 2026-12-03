@@ -1,0 +1,23 @@
+# QA evidence summary — Management Cockpit Training Deck
+
+Environment:
+OS: Windows-10-10.0.19045-SP0
+Python: 3.13.14
+python-pptx: 1.0.2
+PDF export: Microsoft PowerPoint COM (SaveAs ppSaveAsPDF, vector)
+Wireframe rendering: Microsoft Edge headless (SVG source -> PNG 900px width)
+
+Commands (all re-runnable from repo root):
+$ python tools/verify.py                      -> evidence/verify.txt   (TOTAL: 32/32 checks green)
+$ python -m pytest tests/ -q                  -> 13 passed
+$ python tools/orphan_line_gate.py            -> evidence/qa_orphan_line.txt (0 hits)
+$ python tools/geometry_gate.py management_cockpit_training.pptx  -> evidence/qa_geometry.txt
+$ python tools/ai_flavor_gate.py management_cockpit_training.pptx -> evidence/qa_ai_flavor.txt (FAIL=0 WARN=0)
+$ python tools/render_pages.py                -> evidence/render/page_01..20.png (visual QA)
+
+Visual review notes:
+- P05 metric definition table: all 7 metrics verbatim, no cell overflow.
+- P09/P11/P13/P15/P18 embed wireframe renders; no distortion or overlap.
+- Page-header chapter tags widened after first render (a trailing ")" wrapped
+  onto its own line on P05); fixed and re-rendered.
+- P02 chapter map line 6 extended with the full boundary sentence and re-checked.

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" font-family="Microsoft YaHei, sans-serif">
+  <rect width="900" height="560" fill="#F7F9FC"/>
+  <rect x="0" y="0" width="900" height="54" fill="#1F3A5F"/>
+  <text x="24" y="35" fill="#FFFFFF" font-size="19">管理驾驶舱</text>
+  <!-- 页签 -->
+  <g font-size="14" text-anchor="middle">
+    <rect x="300" y="12" width="96" height="30" rx="4" fill="#FFFFFF"/>
+    <text x="348" y="32" fill="#1F3A5F" font-weight="bold">经营看板</text>
+    <text x="452" y="32" fill="#AFC2DA">商机漏斗</text>
+    <text x="548" y="32" fill="#AFC2DA">风险</text>
+    <text x="640" y="32" fill="#AFC2DA">审批</text>
+    <text x="756" y="32" fill="#E8B04B">Agent 质量月报</text>
+  </g>
+  <!-- 数据截至时间戳 -->
+  <rect x="24" y="72" width="852" height="30" rx="4" fill="#EEF3FA"/>
+  <text x="40" y="92" fill="#263445" font-size="13">数据截至：2026-10-31 营业结束（T+1） · 示例数字全部为虚构</text>
+  <!-- 7 指标卡 -->
+  <text x="48" y="132" fill="#1F3A5F" font-size="16" font-weight="bold">核心指标（7）</text>
+  <g fill="#FFFFFF" stroke="#4A6FA5" stroke-width="1.5">
+    <rect x="24" y="146" width="270" height="84" rx="6"/>
+    <rect x="316" y="146" width="270" height="84" rx="6"/>
+    <rect x="608" y="146" width="268" height="84" rx="6"/>
+    <rect x="24" y="244" width="270" height="84" rx="6"/>
+    <rect x="316" y="244" width="270" height="84" rx="6"/>
+    <rect x="608" y="244" width="268" height="84" rx="6"/>
+    <rect x="24" y="342" width="270" height="84" rx="6"/>
+  </g>
+  <g fill="#263445" font-size="14">
+    <text x="40" y="172">在籍会员企业数</text><text x="40" y="200" font-size="22" font-weight="bold">108 家</text><text x="150" y="200" font-size="12" fill="#6B7A8C">期末快照 · 虚构</text>
+    <text x="332" y="172">出租率</text><text x="332" y="200" font-size="22" font-weight="bold">82%</text><text x="390" y="200" font-size="12" fill="#6B7A8C">月 · 虚构</text>
+    <text x="624" y="172">续约率</text><text x="624" y="200" font-size="22" font-weight="bold">76%</text><text x="682" y="200" font-size="12" fill="#6B7A8C">月 · 虚构</text>
+    <text x="40" y="270">活动场次与到场率</text><text x="40" y="298" font-size="22" font-weight="bold">12 场 · 88%</text><text x="180" y="298" font-size="12" fill="#6B7A8C">月 · 虚构</text>
+    <text x="332" y="270">新增商机数</text><text x="332" y="298" font-size="22" font-weight="bold">47 条</text><text x="420" y="298" font-size="12" fill="#6B7A8C">月 · 虚构</text>
+    <text x="624" y="270">商机转化率</text><text x="624" y="298" font-size="22" font-weight="bold">66%</text><text x="700" y="298" font-size="12" fill="#6B7A8C">月 · 31÷47 · 虚构</text>
+    <text x="40" y="368">新人独立上岗天数</text><text x="40" y="396" font-size="22" font-weight="bold">9 天</text><text x="100" y="396" font-size="12" fill="#6B7A8C">批次均值 · 虚构</text>
+  </g>
+  <!-- 右下角 AI 助手入口 -->
+  <g>
+    <rect x="640" y="368" width="236" height="130" rx="10" fill="#FDF6EA" stroke="#C8791A" stroke-width="2"/>
+    <circle cx="676" cy="404" r="16" fill="#C8791A"/>
+    <text x="676" y="410" fill="#FFFFFF" font-size="15" text-anchor="middle" font-weight="bold">AI</text>
+    <text x="704" y="410" fill="#8A5A12" font-size="15" font-weight="bold">员工 AI 助手</text>
+    <text x="662" y="440" fill="#263445" font-size="12">只读问数 · 不能触发写入</text>
+    <text x="662" y="460" fill="#263445" font-size="12">回答附指标口径与数据时间</text>
+    <rect x="662" y="472" width="120" height="16" rx="8" fill="#FFFFFF" stroke="#C8791A"/>
+    <text x="670" y="484" fill="#8A5A12" font-size="11">请输入您的问题…</text>
+    <circle cx="852" cy="480" r="12" fill="#C8791A"/>
+    <text x="852" y="484" fill="#FFFFFF" font-size="11" text-anchor="middle">→</text>
+  </g>
+  <text x="48" y="530" fill="#6B7A8C" font-size="13">线框示意 · 全虚构 · 不出现客户名与真实数据 · 商机漏斗 / 风险 / 审批 / Agent 质量月报见其余页签</text>
+</svg>

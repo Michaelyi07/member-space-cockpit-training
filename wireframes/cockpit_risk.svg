@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" font-family="Microsoft YaHei, sans-serif">
+  <rect width="900" height="520" fill="#F7F9FC"/>
+  <rect x="0" y="0" width="900" height="54" fill="#1F3A5F"/>
+  <text x="24" y="35" fill="#FFFFFF" font-size="19">管理驾驶舱</text>
+  <g font-size="14" text-anchor="middle">
+    <text x="348" y="32" fill="#AFC2DA">经营看板</text>
+    <text x="452" y="32" fill="#AFC2DA">商机漏斗</text>
+    <rect x="500" y="12" width="96" height="30" rx="4" fill="#FFFFFF"/>
+    <text x="548" y="32" fill="#1F3A5F" font-weight="bold">风险</text>
+    <text x="640" y="32" fill="#AFC2DA">审批</text>
+    <text x="756" y="32" fill="#E8B04B">Agent 质量月报</text>
+  </g>
+  <!-- 范围切换 -->
+  <rect x="24" y="72" width="852" height="34" rx="4" fill="#EEF3FA"/>
+  <text x="40" y="95" fill="#263445" font-size="13">范围：</text>
+  <rect x="80" y="78" width="92" height="24" rx="12" fill="#1F3A5F"/>
+  <text x="126" y="95" fill="#FFFFFF" font-size="13" text-anchor="middle" font-weight="bold">本会所</text>
+  <rect x="184" y="78" width="92" height="24" rx="12" fill="#FFFFFF" stroke="#4A6FA5"/>
+  <text x="230" y="95" fill="#4A6FA5" font-size="13" text-anchor="middle">集团</text>
+  <text x="300" y="95" fill="#6B7A8C" font-size="12">统计窗：自然月 · 示例数字全部为虚构 · 切范围时同步核对统计窗</text>
+  <!-- 风险等级分布 -->
+  <text x="48" y="140" fill="#1F3A5F" font-size="16" font-weight="bold">风险等级分布（本会所 · 逐条清单）</text>
+  <g font-size="13">
+    <rect x="48" y="156" width="260" height="64" rx="6" fill="#FBECEC" stroke="#B04A3A"/>
+    <text x="64" y="182" fill="#8A3527" font-weight="bold">高风险　3 件（虚构）</text>
+    <text x="64" y="204" fill="#6B7A8C" font-size="12">红色 · 逐条过</text>
+    <rect x="328" y="156" width="260" height="64" rx="6" fill="#FBF3E4" stroke="#C8791A"/>
+    <text x="344" y="182" fill="#8A5A12" font-weight="bold">中风险　11 件（虚构）</text>
+    <text x="344" y="204" fill="#6B7A8C" font-size="12">黄色 · 看趋势</text>
+    <rect x="608" y="156" width="268" height="64" rx="6" fill="#EDF5EE" stroke="#4A7A50"/>
+    <text x="624" y="182" fill="#33583A" font-weight="bold">低风险　27 件（虚构）</text>
+    <text x="624" y="204" fill="#6B7A8C" font-size="12">绿色 · 常规巡检</text>
+  </g>
+  <!-- 处置状态 -->
+  <text x="48" y="256" fill="#1F3A5F" font-size="16" font-weight="bold">处置状态</text>
+  <g fill="#FFFFFF" stroke="#4A6FA5" stroke-width="1.5">
+    <rect x="48" y="272" width="260" height="70" rx="6"/>
+    <rect x="328" y="272" width="260" height="70" rx="6"/>
+    <rect x="608" y="272" width="268" height="70" rx="6"/>
+  </g>
+  <g font-size="14" fill="#263445">
+    <text x="64" y="300">已派入处理　18 件（虚构）</text>
+    <text x="344" y="300">待派入　9 件（虚构）</text>
+    <text x="624" y="300">已闭环　14 件（虚构）</text>
+    <text x="64" y="322" font-size="12" fill="#6B7A8C">责任人已确认</text>
+    <text x="344" y="322" font-size="12" fill="#6B7A8C">超过 48h 待派入将升级提醒</text>
+    <text x="624" y="322" font-size="12" fill="#6B7A8C">闭环以复核确认为准</text>
+  </g>
+  <!-- 清单示例 -->
+  <text x="48" y="384" fill="#1F3A5F" font-size="16" font-weight="bold">高风险清单（本会所 · 逐条）</text>
+  <rect x="48" y="396" width="828" height="36" rx="4" fill="#FBECEC"/>
+  <text x="64" y="419" fill="#8A3527" font-size="13">R-101（虚构）　某可出租单元安全隐患　·　已派入　·　截止 11-05</text>
+  <rect x="48" y="438" width="828" height="36" rx="4" fill="#FBECEC"/>
+  <text x="64" y="461" fill="#8A3527" font-size="13">R-102（虚构）　续约到期未跟进预警　·　待派入　·　截止 11-03</text>
+  <text x="48" y="502" fill="#6B7A8C" font-size="13">线框示意 · 全虚构 · 不出现客户名与真实数据 · 集团范围按类别聚合小计，粒度与逐条清单不同</text>
+</svg>

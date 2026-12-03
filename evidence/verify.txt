@@ -1,0 +1,34 @@
+[PASS] C1-pages 18-22 — slides=20
+[PASS] C1-notes json 20 entries — count=20
+[PASS] C1-notes embedded in pptx on every page — with_notes=20/20
+[PASS] C1-notes carry talk track + question prompts + error responses + time allocation
+[PASS] C1-page ids P01-P20 bound — ids=P01..P20
+[PASS] C1-notes order matches slide order 1:1 — mismatch=[]
+[PASS] C2-metric verbatim: 在籍会员企业数
+[PASS] C2-metric verbatim: 出租率
+[PASS] C2-metric verbatim: 续约率
+[PASS] C2-metric verbatim: 活动场次与到场率
+[PASS] C2-metric verbatim: 新增商机数
+[PASS] C2-metric verbatim: 商机转化率
+[PASS] C2-metric verbatim: 新人独立上岗天数
+[PASS] C2-definition table present — tables=1
+[PASS] C2-table rows = 1 header + 7 metrics — rows=8
+[PASS] C2-each of 7 rows has metric name + numerator + denominator + period — 在籍会员企业数:分子[统计期末状态为「在籍」的]分母[—（存量指标，无分母）]周期[期末快照（自然月）]; 出租率:分子[期内处于出租状态的可出租]分母[期内可供出租的空间单元总]周期[自然月] …
+[PASS] C2-renewal-rate formula verbatim (到期且已续约 ÷ 本期到期)
+[PASS] C2-zero-denominator rule (— not 0%)
+[PASS] C3-只读
+[PASS] C3-不能触发写入
+[PASS] C3-回答附指标口径与数据时间
+[PASS] C3-AI 不计算金额
+[PASS] C3-引用前须复核（复核队列）
+[PASS] C3-不得直接对外发送
+[PASS] C3-chapter6 pages P15-P17 carry the boundary wording
+[PASS] C4-fictional tags throughout deck (>=20 hits) — hits=27
+[PASS] C4-cover carries fictional declaration
+[PASS] C4-wireframes 5 svg source files, each marked fictional — files=['agent_quality_report.svg', 'cockpit_approval.svg', 'cockpit_business.svg', 'cockpit_funnel.svg', 'cockpit_risk.svg']
+[PASS] C4-wireframe PNGs embedded on tab-intro pages — pictures=5
+[PASS] C4-no real-looking mobile numbers — hits=[]
+[PASS] C6-no local machine paths/addresses in deck — hits=[]
+[PASS] C6-no real-looking company names (X有限公司/集团) — hits=[]
+
+TOTAL: 32/32 checks green

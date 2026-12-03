@@ -1,0 +1,2 @@
+== ai_flavor_gate == FAIL=0 WARN=0
+RESULT: PASS（WARN 项须目检确认）
