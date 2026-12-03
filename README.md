@@ -15,14 +15,15 @@ number or local machine path appears in any deliverable.
 | `lesson_plan.md` | Verbatim-level instructor plan: 7 chapters matching the order brief verbatim, objectives, question chains, per-page lecture script with question prompts / common-error responses / time allocation |
 | `notes_per_page.json` | page_id (P01–P20) → full speaker note (talk track + prompts + error responses + time) |
 | `wireframes/*.svg` | 5 wireframe source files (SVG): business dashboard with the employee-AI entry at bottom-right, funnel, risk (site vs group scope), approval, agent quality monthly report |
-| `build_pptx.py`, `tools/` | Reproducible build + verification + QA + render scripts |
+| `build_pptx.py`, `tools/` | Reproducible build + wireframe rendering + verification + QA + render scripts |
 | `evidence/` | Real command outputs (verify 32/32 checks, QA gates, env) and rendered-page PNGs |
 
 ## Reproduce
 
 ```bash
 python -m pip install python-pptx pillow   # python-pptx 1.0.2 verified
-python build_pptx.py                       # rebuild pptx + notes from lesson_plan.md
+python tools/render_wireframes.py          # SVG wireframes -> build/render PNGs (Edge headless; run before build_pptx)
+python build_pptx.py                       # rebuild pptx + notes from lesson_plan.md (reads build/render/*.png)
 python tools/verify.py                     # 32 acceptance checks -> evidence/verify.txt
 python -m pytest tests/ -q                 # 13 acceptance tests, real output: 13 passed
 python tools/orphan_line_gate.py           # 0 hits (evidence/qa_orphan_line.txt)

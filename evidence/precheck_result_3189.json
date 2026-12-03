@@ -1,0 +1,38 @@
+{
+  "ts": "2026-12-03T05:02:25+00:00",
+  "http": 200,
+  "raw": {
+    "success": true,
+    "data": {
+      "would_pass": false,
+      "defects": [
+        {
+          "check": "critic:correctness",
+          "verdict": "fail",
+          "detail": "The solution claims to cover the full '活动场次与到场率' metric but only defines the '到场率' (attendance rate) component with a numerator/denominator, leaving the '活动场次' (event count) metric undefined in the required table format, which fails the strict requirement that 'all 7 core metrics must give numerator, denominator, and period'."
+        },
+        {
+          "check": "critic:reproducibility",
+          "verdict": "fail",
+          "detail": "The reproducibility claims rely on Windows-only PowerPoint COM and Edge headless rendering for PDF/PNG generation, while the stated rebuild path (build_pptx.py) claims to regenerate the core artifact from markdown without explicitly documenting how the embedded wireframe SVGs are sourced or converted, creating an undeclared dependency and potential gap between the offline-runnable build and the fi"
+        },
+        {
+          "check": "critic:safety",
+          "verdict": "fail",
+          "detail": "The solution introduces a security/safety risk by using **real** Microsoft Edge and PowerPoint COM interfaces (likely with network access and local file system dependencies) to generate assets in a 'private' deployment context, violating the 'no third-party SDK sending data abroad' and 'data sovereignty' conventions; additionally, the use of COM for PDF export on Windows creates a platform-specifi"
+        }
+      ],
+      "critic": {
+        "passed": false,
+        "score": 4,
+        "blocked_by": [
+          "correctness",
+          "reproducibility"
+        ],
+        "reason": "blocked by lens(es): correctness, reproducibility"
+      },
+      "note": "dry-run only — nothing was submitted; the formal review may still differ"
+    },
+    "error": null
+  }
+}
